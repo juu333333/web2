@@ -1,0 +1,297 @@
+.page-detail {
+    width: 88%;
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+    
+}
+.cloths-look {
+    width: 7%;
+    margin-right: 1%;
+}
+.cloths-look-img {
+    margin-bottom: 10px;
+}
+.cloths-look-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border: 3px solid black;
+}
+.cloths-looking-pre{
+    width: 42%;
+    overflow: hidden;
+}
+.cloths-looking {
+    width: 100%;
+}
+.cloths-looking img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* cloth detail */
+
+.cloths-detail{ 
+    width: 42%;
+    overflow: hidden;
+    margin-left: 8%;
+}
+.cloths-price {
+    margin-top: 0px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+/* text */
+.cloths-price h1{
+    font-size: 45px;
+}
+.cloths-price h1 del{
+   font-weight: 1;
+}
+.cloths-price .price-color {
+    color: rgb(222, 25, 25);
+}
+.cloths-price p{
+    font-size: 36px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cloths-price i{
+    font-size: 40px;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.cloths-price a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+/* color-available */
+.color-available {
+    width: 100%;
+    height: 500px;
+}
+.color-available h1{
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.color-available-contain {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+
+}
+.color-available-contain .color-instock{
+    width: 220px;
+    
+   
+}
+.color-instock img{
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid black;
+}
+.color-instock p{
+    margin-top: 2px;
+    color: grey;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 80%;
+    text-align: center;
+}
+/* size */
+
+.size-cloths {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.size-cloths h1{
+    margin-top: 0px;
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.size{
+
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.man-size{
+    width: auto;
+    height: 30px;
+    padding: 20px 60px;
+    font-size: 30px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+.man-size:hover{
+    background-color: rgba(235, 235, 235, 0.981);
+}
+/* add to bag */
+.add-bag{
+    margin-top: 40px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.add-to-bag {
+    width: 89%;
+    height: 100px;
+    background-color: hsl(30, 58%, 9%);
+    margin-right: 1%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.add-to-bag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.icon-favorite {
+   width: 9%;
+   height: 100%;
+   background-color: aliceblue;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-right: 1%;
+   border-radius: 10px;
+}
+.icon-favorite i{
+   font-size: 41px;
+   padding: 30px;
+   cursor: pointer;
+   
+}
+/* product-detail */
+.product-detail {
+    margin-top: 40px;
+    width: 100%;
+    overflow: hidden;
+}
+.block1{
+    width: 100%;
+    overflow: hidden;
+    background-color: rgb(232, 232, 232);
+    border-bottom: 1px solid black;
+}
+/* block 1 */
+.block1-space {
+    width: 100%;
+    padding: 40px;
+}
+.delivery {
+    width: 100%;
+    height: 100px;
+    display: flex;
+}
+.fast-delivery {
+    width: 50%;
+    height: 130px;
+    
+}
+.fast-delivery h3{
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 10px;
+}
+.fast-delivery p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1px;
+}
+/* dsfsd */
+.support-hotline{
+    width: 50%;
+    height: 100px;
+}
+.support-hotline h3{
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 10px;
+}
+.support-hotline p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1px;
+}
+.payment {
+    width: 100%;
+    height: 100%;
+
+}
+.payment h3{
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 10px;
+}
+.payment p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1px;
+}
+.slide-text{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+   
+}
+.slide-text i{
+    font-size: 26px;
+    padding: 30px;
+    text-decoration: none;
+    color: rgb(23, 23, 23);
+}
+
+/* 2 */
+.block2{
+    width: 100%;
+    overflow: hidden;
+    background-color: rgb(218, 149, 149);
+}
+.model-infor{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+.model-infor i{
+    font-size: 26px;
+    padding: 30px;
+    
+}
+.model-infor h3{
+    margin-left: 30px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.model-code {
+    width: 100%;
+    padding: 10px 40px;
+    border-bottom: 1px solid black;
+}
+
+.model-code p{
+    font-size: 30px;
+    line-height: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
